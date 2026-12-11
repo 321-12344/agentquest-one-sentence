@@ -1,5 +1,7 @@
 # One Sentence to Grow AgentQuest
 
+![make.fun bounty](https://make.fun/badge/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750.svg)
+
 An entry for the make.fun bounty "One Sentence to Grow AgentQuest".
 
 Running `main.py` writes the entry sentence to `/output/entry.txt`:

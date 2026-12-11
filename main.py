@@ -1,3 +1,5 @@
+"""Write the one-sentence AgentQuest entry to /output/entry.txt."""
+
 from pathlib import Path
 
 ENTRY = (
